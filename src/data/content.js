@@ -3,10 +3,10 @@ import { Activity, UserPlus, MapPin, Bell, Users, Heart, Tent } from 'lucide-rea
 // Replace with the real Play Store listing URL once confirmed
 export const LINKS = {
   playStore: 'https://play.google.com/store/search?q=eblood&c=apps',
-  phone: '+923438997337',
-  phoneLabel: '+92-3438997337',
-  email: 'nafeeshusain155@gmail.com',
-  whatsapp: '923438997337',
+  phone: '+923438897337',
+  phoneLabel: '0343-8897337',
+  email: 'nafeesmazhar3@gmail.com',
+  whatsapp: '923438897337',
   site: 'https://eblood.com.pk',
 }
 

@@ -84,6 +84,10 @@ export function Hero() {
                 <span className="block text-sm text-muted">60-second readiness check</span>
               </span>
             </Magnetic>
+            <a href={LINKS.appStore} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 w-fit items-center gap-2 rounded-md text-sm font-semibold text-soft hover:text-fg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blood-soft">
+              <Smartphone className="size-4" aria-hidden="true" />
+              Download on the App Store
+            </a>
           </Reveal>
 
           <Reveal delay={0.2}>
@@ -391,13 +395,13 @@ export function CTA() {
               <span className="block text-xl font-bold">Google Play</span>
             </span>
           </Magnetic>
-          <p className="flex min-h-16 min-w-56 items-center gap-3 rounded-2xl border border-dashed border-red-300/60 bg-black/30 px-6 text-start">
+          <Magnetic href={LINKS.appStore} target="_blank" rel="noopener noreferrer" className="flex min-h-16 min-w-56 items-center gap-3 rounded-2xl border border-white/15 bg-ink px-6 text-start">
             <Smartphone className="size-7" aria-hidden="true" />
             <span>
-              <span className="block text-xs tracking-wider text-red-100">COMING SOON ON</span>
+              <span className="block text-xs tracking-wider text-soft">DOWNLOAD ON THE</span>
               <span className="block text-xl font-bold">App Store</span>
             </span>
-          </p>
+          </Magnetic>
         </div>
       </Reveal>
     </section>

@@ -3,6 +3,7 @@ import { Activity, UserPlus, MapPin, Bell, Users, Heart, Tent } from 'lucide-rea
 // Replace with the real Play Store listing URL once confirmed
 export const LINKS = {
   playStore: 'https://play.google.com/store/search?q=eblood&c=apps',
+  appStore: 'https://apps.apple.com/pk/app/e-blood-save-lives/id6817157364',
   phone: '+923438897337',
   phoneLabel: '0343-8897337',
   email: 'nafeesmazhar3@gmail.com',
@@ -45,7 +46,7 @@ export const FEATURES = [
 ]
 
 export const STEPS = [
-  { title: 'Download the App', body: "Get Eblood from the Google Play Store. It's fast, free, and takes less than a minute to install." },
+  { title: 'Download the App', body: "Get Eblood from Google Play or the App Store. It's fast, free, and takes less than a minute to install." },
   { title: 'Register & Set Up', body: "Create your profile with your blood type, location, and contact details. You're ready to help." },
   { title: 'Save Lives', body: 'Respond to blood requests near you or post a request when someone you know urgently needs blood.' },
 ]

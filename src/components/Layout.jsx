@@ -4,7 +4,7 @@ import { X, Download, Menu, AlertTriangle, Phone, Mail, MessageCircle, MapPin, H
 import { Link, useLocation } from 'react-router'
 import { NAV, TICKER, LINKS, SOCIAL } from '../data/content'
 import { usePrefs } from '../lib/prefs'
-import { Logo, Magnetic, spring } from './ui'
+import { Logo, spring } from './ui'
 
 export function Banner() {
   const { bannerClosed, set } = usePrefs()
@@ -89,10 +89,10 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <Magnetic href={LINKS.playStore} target="_blank" rel="noopener" className="hidden min-h-11 items-center gap-2 rounded-full bg-blood px-5 text-sm font-bold text-white shadow-lg shadow-blood/30 hover:bg-blood-deep sm:inline-flex">
+          <Link to="/#download" className="hidden min-h-11 items-center gap-2 rounded-full bg-blood px-5 text-sm font-bold text-white shadow-lg shadow-blood/30 hover:bg-blood-deep sm:inline-flex">
             <Download className="size-4" aria-hidden="true" />
             Download App
-          </Magnetic>
+          </Link>
           <button onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="mobile-nav" aria-label="Menu" className="flex size-11 items-center justify-center rounded-xl border border-line md:hidden">
             {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
           </button>
@@ -111,9 +111,9 @@ export function Header() {
                 </li>
               ))}
               <li>
-                <a href={LINKS.playStore} target="_blank" rel="noopener" className="mt-2 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-blood font-bold">
+                <Link to="/#download" onClick={() => setOpen(false)} className="mt-2 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-blood font-bold">
                   <Download className="size-5" aria-hidden="true" /> Download App
-                </a>
+                </Link>
               </li>
             </ul>
           </motion.nav>
